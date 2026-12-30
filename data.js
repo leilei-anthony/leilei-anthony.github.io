@@ -1,7 +1,20 @@
+const education = [
+    {
+        title: "Nara Institute of Science and Technology (NAIST) | Prospective PhD Student",
+        desc: "Provisionally selected for the NAIST International Scholar Program, doctoral course, starting October 2027.",
+        date: "Oct. 2027 (Expected)"
+    },
+    {
+        title: "De La Salle University | BSMS Computer Science",
+        desc: "Consistent Dean's Lister with a CGPA of 3.5/4.0. Relevant coursework: Large Language Models, Machine Learning, Affective Computing and Multimodal Interactions, Design and Analysis of Algorithms, Advanced Software Engineering, Advanced Database Systems, Statistical Modeling and Simulation.",
+        date: "2022 – 2027 (Expected)"
+    }
+];
+
 const experience = [
     {
         title: "NAIST, HAI Lab | Research Intern (JST Y-Tec Program)",
-        desc: "Conducting research on applying Large Language Models (LLMs) to hydrology and Disaster Risk Reduction and Management (DRRM) at the Human-AI Interaction (HAI) Laboratory, as a selected participant in the JST Y-Tec exchange program.",
+        desc: "Conducted research on applying Large Language Models (LLMs) to hydrology and Disaster Risk Reduction and Management (DRRM) at the Human-AI Interaction (HAI) Laboratory, as a selected participant in the JST Y-Tec exchange program.",
         date: "Jul. 2026 – Aug. 2026"
     },
     {
@@ -22,7 +35,7 @@ const experience = [
     },
     {
         title: "TE3D House | Researcher",
-        desc: "Developed an emotion recognition pipeline achieving 89% accuracy on the DAISEE dataset. Processed and labeled over 9,000 frames of video data for multi-modal affective computing models.",
+        desc: "Developed an emotion recognition pipeline achieving 89% accuracy on the DAiSEE dataset. Processed and labeled over 9,000 frames of video data for multi-modal affective computing models.",
         link: "https://www.dlsu.edu.ph/research/research-centers/adric/te3d/",
         date: "Nov. 2024 – Present"
     },
@@ -45,7 +58,7 @@ const projects = [
     },
     {
         title: "Recallify: Spaced-Repetition Platform",
-        desc: "Architected end-to-end system logic and established DevOps infrastructure, including a Git-based CI/CD pipeline and Jest testing suite for implementation of a custom Spaced-Repetition Sytem algorithm to optimize memory retention."
+        desc: "Architected end-to-end system logic and established DevOps infrastructure, including a Git-based CI/CD pipeline and Jest testing suite for implementation of a custom Spaced-Repetition System algorithm to optimize memory retention."
     },
     {
         title: "Kiku: Primed Listening",
@@ -57,7 +70,7 @@ const projects = [
 const papers = [
     {
         title: "Temporal Sampling Strategies for Engagement Detection (ICCE 2026)",
-        desc: "Temporal Sampling Strategies for Student Engagement Detection. Accepted at the Learning Behavior & AI Agency (LBAA) Joint Workshop, 34th International Conference on Computers in Education (ICCE 2026), Christchurch, New Zealand.",
+        desc: "Temporal Sampling Strategies for Student Engagement Detection. Presented at the Learning Behavior & AI Agency (LBAA) Joint Workshop, 34th International Conference on Computers in Education (ICCE 2026), Christchurch, New Zealand.",
         link: "https://open-aied.github.io/LBAA-ICCE2026/",
         date: "2026"
     },
@@ -68,7 +81,7 @@ const papers = [
     },
     {
         title: "Quantum vs. Classical ML for Emotion Recognition (TENCON 2026)",
-        desc: "A Comparative Study of Quantum and Classical Machine Learning for Academic Emotion Recognition. Accepted at the 2026 IEEE Region 10 Conference (TENCON 2026), Bali, Indonesia.",
+        desc: "A Comparative Study of Quantum and Classical Machine Learning for Academic Emotion Recognition. Presented at the 2026 IEEE Region 10 Conference (TENCON 2026), Bali, Indonesia.",
         date: "2026"
     },
     {
@@ -121,7 +134,7 @@ const stack = [
     },
     {
         title: "Platforms & Design",
-        desc: "Google Colab, Git, Github, Hugging Face, Proxmox, Figma, Adobe Illustrator, Canva"
+        desc: "Google Colab, Git, GitHub, Hugging Face, Proxmox, Figma, Adobe Illustrator, Canva"
     },
     {
         title: "Interests",

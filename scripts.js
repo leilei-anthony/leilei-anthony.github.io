@@ -36,6 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     // Render all sections from data.js
+    renderList(education, 'education-list');
     renderList(experience, 'experience-list');
     renderList(projects, 'project-list');
     renderList(papers, 'paper-list');
